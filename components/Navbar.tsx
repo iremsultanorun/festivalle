@@ -32,10 +32,7 @@ export default function Navbar() {
 
   return (
     <>
-      {/* NAV — z-20, ama menü açıkken logo ve buton gizlenir */}
-      <nav className="w-full fixed top-0 left-0 z-20 bg-transparent px-6 min-[1150px]:px-24 py-6 md:py-8 flex justify-between items-center select-none pointer-events-none">
-        
-        {/* Logo — menü açıkken gizle */}
+      <nav className="w-full fixed top-0 left-0 z-20 px-6 min-[1150px]:px-24 py-6 md:py-8 flex justify-between items-center select-none pointer-events-none bg-linear-to-b from-black via-black to-transparent">
         <div
           className={`font-modak text-2xl sm:text-3xl text-pink-600 tracking-widest hover:scale-105 transition-all duration-300 pointer-events-auto ${
             menuOpen ? "opacity-0 pointer-events-none" : "opacity-100"
@@ -43,8 +40,6 @@ export default function Navbar() {
         >
           FSTVL.
         </div>
-
-        {/* Desktop linkler */}
         <div className="hidden lg:flex items-center gap-10 font-geist-mono font-bold text-sm capitalize tracking-[0.2em] text-white pointer-events-auto">
           {NAV_LINKS.map(({ href, label }) => (
             <Link
@@ -59,7 +54,6 @@ export default function Navbar() {
         </div>
 
         <div className="flex items-center gap-3">
-          {/* Kabileye Katıl — menü açıkken gizle */}
           <Link
             href="#bilet"
             onClick={(e) => handleAnchorClick(e, "#bilet")}
@@ -74,8 +68,6 @@ export default function Navbar() {
               Kabileye Katıl
             </span>
           </Link>
-
-          {/* Hamburger — her zaman z-50'de, overlay'in üstünde */}
           <button
             onClick={() => setMenuOpen((prev) => !prev)}
             className="lg:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5 relative pointer-events-auto"
@@ -87,8 +79,6 @@ export default function Navbar() {
           </button>
         </div>
       </nav>
-
-      {/* Overlay — z-10, nav'ın altında */}
       <div
         className={`fixed inset-0 z-10 bg-black flex flex-col justify-center px-10 transition-all duration-500 lg:hidden ${
           menuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"

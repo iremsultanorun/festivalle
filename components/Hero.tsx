@@ -100,8 +100,8 @@ export default function Hero() {
         ))}
       </div>
 
-      <div className="scroll-indicator absolute bottom-8 flex flex-col items-center gap-2 text-neutral-400 font-sans text-xs tracking-widest uppercase pointer-events-none">
-        <span>Aşağı Kaydır</span>
+      <div className="scroll-indicator absolute bottom-4 sm:bottom-8 flex flex-col items-center gap-2 text-neutral-400 font-sans text-xs tracking-widest uppercase pointer-events-none">
+        <span className="max-[801px]:hidden">Aşağı Kaydır</span>
         <svg className="scroll-arrow w-5 h-5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
         </svg>
