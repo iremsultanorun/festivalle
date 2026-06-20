@@ -1,14 +1,11 @@
 export default function FestivalFooter() {
   return (
     <footer className="w-full bg-neutral-950 text-white font-sans border-t border-white/5 relative overflow-hidden">
-      {/* Arka Plan Hafif Işık Efekti */}
       <div className="absolute bottom-0 right-0 w-100 h-100 bg-yellow-500/5 blur-[150px] rounded-full pointer-events-none" />
       
-      {/* ANA İÇERİK ALANI */}
       <div className="max-w-7xl mx-auto px-6 pt-16 pb-12 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-neutral-800">
           
-          {/* 1. KOLON: LOGO & MİSYON (4 Kutu Genişlik) */}
           <div className="md:col-span-4 flex flex-col gap-4">
             <h3 className="text-2xl font-black tracking-[0.3em] text-transparent bg-clip-text bg-linear-to-r from-white to-neutral-400">
               KABİLE
@@ -16,7 +13,6 @@ export default function FestivalFooter() {
             <p className="text-xs text-neutral-400 leading-relaxed max-w-sm">
               Müziğin ritmini, dijital sanatın büyüleyici dünyasını ve mistik hikayeleri tek bir çatı altında toplayan multidisipliner bir festival deneyimi. Kabileye katıl, vizyonu paylaş.
             </p>
-            {/* Sosyal Medya İkonları */}
             <div className="flex items-center gap-4 mt-2">
               {["instagram", "spotify", "youtube", "soundcloud"].map((social) => (
                 <a 
@@ -30,7 +26,6 @@ export default function FestivalFooter() {
             </div>
           </div>
 
-          {/* 2. KOLON: KEŞFET (2 Kutu Genişlik) */}
           <div className="md:col-span-2 flex flex-col gap-3">
             <span className="text-[10px] font-bold tracking-[0.2em] text-yellow-400 uppercase mb-1">
               KEŞFET
@@ -43,7 +38,6 @@ export default function FestivalFooter() {
             </ul>
           </div>
 
-          {/* 3. KOLON: DENEYİM (2 Kutu Genişlik) */}
           <div className="md:col-span-2 flex flex-col gap-3">
             <span className="text-[10px] font-bold tracking-[0.2em] text-yellow-400 uppercase mb-1">
               DENEYİM
@@ -55,8 +49,6 @@ export default function FestivalFooter() {
               <li><a href="#camping" className="hover:text-white transition-colors">KAMP & ALAN</a></li>
             </ul>
           </div>
-
-          {/* 4. KOLON: BÜLTEN ABONELİĞİ (4 Kutu Genişlik) */}
           <div className="md:col-span-4 flex flex-col gap-3">
             <span className="text-[10px] font-bold tracking-[0.2em] text-yellow-400 uppercase mb-1">
               KABİLE BÜLTENİ
@@ -80,8 +72,6 @@ export default function FestivalFooter() {
           </div>
 
         </div>
-
-        {/* ALT BİLGİ & TELİF ALANI */}
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] font-medium tracking-wider text-neutral-500">
           <p className="uppercase">
             © 2026 KABİLE ART & MUSIC FESTIVAL. ALL RIGHTS RESERVED.
