@@ -10,6 +10,9 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-bubble: var(--font-rubik-bubbles);
+  --font-modak: var(--font-modak);
+  --font-fuzzy: var(--font-fuzzy-bubbles);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,10 +20,4 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
