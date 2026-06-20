@@ -101,7 +101,7 @@ export default function CylinderTimeline() {
   const radius = 480; 
 
   return (
-    <div ref={containerRef} className="w-full h-screen bg-[linear-gradient(0deg,rgba(0,238,242,1)0%,rgba(255,174,0,1)100%)] relative overflow-hidden select-none">
+    <div ref={containerRef} className="w-full h-screen bg-[linear-gradient(0deg,rgba(0,238,242,1)0%,rgba(255,174,0,1)100%)] relative overflow-hidden select-none" id="tunnel">
       <div className="absolute inset-0 bg-radial-gradient from-neutral-900/50 via-neutral-950 to-black z-0" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-72 h-72 sm:w-150 sm:h-150 bg-lime-500/5 blur-[100px] sm:blur-[150px] rounded-full pointer-events-none" />
 

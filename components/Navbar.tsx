@@ -8,8 +8,8 @@ gsap.registerPlugin(ScrollTrigger);
 const NAV_LINKS = [
   { href: "#lineup", label: "Sahne alacaklar" },
   { href: "#discovery", label: "Alanı Keşfet" },
-  { href: "#akis", label: "Zaman Tüneli" },
-  { href: "#sss", label: "Sıkça Sorulanlar" },
+  { href: "#tunnel", label: "Zaman Tüneli" },
+  { href: "#", label: "Sıkça Sorulanlar" },
 ];
 
 export default function Navbar() {
