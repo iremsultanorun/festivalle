@@ -149,7 +149,7 @@ export default function Discovery() {
         className="absolute inset-0 w-full h-screen flex bg-[linear-gradient(0deg,rgba(255,174,0,1)0%,rgba(43,126,255,1)100%)] flex-col justify-between p-6 sm:p-16 z-10 overflow-hidden"
         style={{ perspective: "1200px" }} 
       >
-        <div className="w-full flex justify-between items-start z-30 pointer-events-none mt-4 sm:mt-0">
+        <div className="w-full flex justify-between items-start z-30 pointer-events-none mt-16 sm:mt-10">
           <div>
             <span className="text-[9px] sm:text-xs font-black tracking-[0.3em] uppercase text-neutral-200/80 block mb-1">
               ATMOSFER REHBERİ
