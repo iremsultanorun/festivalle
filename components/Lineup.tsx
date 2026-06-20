@@ -290,7 +290,7 @@ export default function Lineup() {
         <div className="absolute -bottom-20 -left-20 w-48 h-48 bg-cyan-500/10 blur-3xl rounded-full pointer-events-none" />
 
         {/* Resim Alanı */}
-        <div className="w-full sm:flex-[3] lg:flex-none lg:w-full h-28 xs:h-36 sm:h-44 md:h-52 lg:h-64 rounded-2xl overflow-hidden relative bg-neutral-100 shrink-0">
+        <div className="w-full sm:flex-3 lg:flex-none lg:w-full h-28 xs:h-36 sm:h-44 md:h-52 lg:h-64 rounded-2xl overflow-hidden relative bg-neutral-100 shrink-0">
           <Image
             key={activeArtist.id}
             src={activeArtist.img}
@@ -308,7 +308,7 @@ export default function Lineup() {
         </div>
 
         {/* Yazı Alanı */}
-        <div className="w-full sm:flex-[2] lg:flex-none flex flex-col gap-1.5 sm:gap-3 lg:mt-4 min-w-0 justify-center lg:justify-start">
+        <div className="w-full sm:flex-2 lg:flex-none flex flex-col gap-1.5 sm:gap-3 lg:mt-4 min-w-0 justify-center lg:justify-start">
           <h3
             ref={nameTextRef}
             className="font-sans font-black text-base sm:text-2xl md:text-3xl lg:text-3xl text-neutral-900 uppercase tracking-wider truncate"
